@@ -11,7 +11,7 @@ popd > /dev/null
 ## Set trap for catching error
 trap "stop_build" ERR
 
-## Stop build when error is occurred
+## Stop build when an error occurs
 stop_build() {
     echo "Error has occurred. $0 has failed."
     echo "Check $arcus_directory/scripts/build.log"
@@ -66,7 +66,7 @@ build_and_install() {
   popd >> $arcus_directory/scripts/build.log
 }
 
-## Bulid all components
+## Build all components
 ##
 ## @param $1 source directory
 ## @param $2 target directory

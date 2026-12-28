@@ -176,7 +176,7 @@ def inject_zkclient_and_config():
 
       # we need zklist
       if kargs.get('zklist') is None:
-        raise Exception('You should pass comma-seperated ZooKeeper list')
+        raise Exception('You should pass comma-separated ZooKeeper list')
 
       # if we already have context parameter, just pass it
       if kargs.get('context') is not None:
@@ -250,7 +250,7 @@ def initialize(zklist, configfile=None, context=None):
 
 if env.get('zklist') is None:
   env['zklist'] = '127.0.0.1:2181'
-  #raise Exception('Missing zklist: --set zklist="<comma-seperated zookeeper list>"')
+  #raise Exception('Missing zklist: --set zklist="<comma-separated zookeeper list>"')
 
 # initialize global context
 initialize(zklist=env.get('zklist'), configfile=env.get('config'))
@@ -263,7 +263,7 @@ initialize(zklist=env.get('zklist'), configfile=env.get('config'))
 @roles('zookeeper', 'memcached')
 @parallel
 def deploy():
-  """ Deploy current Arcus directory in every nodes. Note that existing directories will be deleted. """
+  """ Deploy current Arcus directory on every node. Note that existing directories will be deleted. """
   # get package directory
   ssh_package_path = os.path.normpath(os.path.join(env.ARCUS_PATH, os.path.pardir))
 
@@ -276,7 +276,7 @@ def deploy():
 @task
 @roles('zookeeper', 'memcached')
 def rsync():
-  """ Rsync current Arcus directory (except zookeeper directory) to every nodes. """
+  """ Rsync current Arcus directory (except zookeeper directory) to every node. """
   # get package directory
   ssh_package_path = os.path.normpath(os.path.join(env.ARCUS_PATH, os.path.pardir))
 
