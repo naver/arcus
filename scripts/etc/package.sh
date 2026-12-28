@@ -35,7 +35,7 @@ get_version() {
 }
 
 ## Get architecture type of the current system.
-## We only support x86_64 only now.
+## We only support x86_64 now.
 ##
 ## @return The architecture type
 get_archtype() {

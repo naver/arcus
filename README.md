@@ -19,7 +19,7 @@ ZooKeeper also maintains a list of alive nodes in each cloud (cache list).
 
 Upon startup, each memcached node contacts ZooKeeper and finds the service code that it belongs to.
 Then the node inserts its name on the cache list so Arcus client can see it.
-ZooKeeper periodically checks if the cache node is alive, remove failed nodes from the cache cloud, and notifies the updated cache list to cache clients.
+ZooKeeper periodically checks if the cache node is alive, removes failed nodes from the cache cloud, and notifies the updated cache list to cache clients.
 With the latest cache list,
 Arcus clients do [consistent hashing][consistent hashing] to find the cache node
 for each key-value operation.
@@ -78,7 +78,7 @@ echo "stats" | nc localhost 11212 | grep version
 STAT version 1.7.0
 ```
 
-To set up Arcus cache clouds on multiple machines, you need following two things.
+To set up Arcus cache clouds on multiple machines, you need the following two things.
 
 * [Arcus cloud configuration file](docs/arcus-cloud-configuration-file.md): Arcus cache cloud settings in JSON format
 * [Arcus cloud admin script (arcus.sh)](docs/arcus-admin-script-usage.md): A tool to control Arcus cache cloud.

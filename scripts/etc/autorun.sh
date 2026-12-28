@@ -8,7 +8,7 @@ popd > /dev/null
 ## Set trap for catching error
 trap "stop_build" ERR
 
-## Stop build when error is occurred
+## Stop build when an error occurs
 stop_build() {
     echo ""
     echo "Error has occurred. $0 has failed."

@@ -11,7 +11,7 @@ Arcus Cache Cloud Setup in Multiple Servers
 README의 [Quick Start][readme-quick-start] 단계를 먼저 진행해 보고
 아래의 Arcus cloud 관리에 필요한 기본 사항을 먼저 읽어보길 권한다.
 
-* [Arucs cloud configuraiton file](arcus-cloud-configuration-file.md)
+* [Arcus cloud configuration file](arcus-cloud-configuration-file.md)
 * [Arcus cloud admin script usage](arcus-admin-script-usage.md)
 
 본 가이드는 아래와 같이 cache001.arcus, cache002.arcus, cache003.arcus의 3대 서버를 사용하여
